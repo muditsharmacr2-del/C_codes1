@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main() 
+{
+int i, j, coef;
+for(i = 0; i < 4; i++) 
+{
+for(j = i; j < 3; j++) 
+{
+printf(" ");
+}
+coef = 1;
+for(j = 0; j <= i; j++) 
+{
+printf("%d ", coef);
+coef = coef * (i - j) / (j + 1);
+}
+printf("\n");
+}
+return 0;
+}
+

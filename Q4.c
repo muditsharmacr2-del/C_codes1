@@ -1,4 +1,4 @@
-//Q4: Write a program to calculate the area and circumference of a circle given its radius.
+// Q4: Write a program to calculate the area and circumference of a circle given its radius.
 
 /*
 Sample Test Cases:
@@ -13,18 +13,16 @@ Output 2:
 Area=28.27, Circumference=18.85
 
 */
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-int a,c,r;
-printf("Enter the radius of circle\n");
-scanf("%d",&r);
-a=3.14*r*r;
-c=2*3.14*r;
-printf("Area of the circle %d\n",a);
-printf("Area of the circle %d\n",c);
-return 0;
+    int a, b;
+    printf("Enter the radius\n");
+    scanf("%d ", &a);
+    int circumference = 2 * 3.14 * a;
+    int area = 3.14 * a * a;
+    printf("%d is the circumference\n ", circumference);
+    printf(" %d is the area", area);
+
+    return 0;
 }
-
-
-

@@ -1,4 +1,4 @@
-//Q8: Write a program to find and display the sum of the first n natural numbers.
+// Q8: Write a program to find and display the sum of the first n natural numbers.
 
 /*
 Sample Test Cases:
@@ -13,17 +13,17 @@ Output 2:
 Sum=55
 
 */
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-int n,result =0;
-printf("Enter the value of n");
-scanf("%d",&n);
-for(int i=1;i<=n;i++)
-{
-result+=i;
-}
-printf("sum of the n natural numbers %d",result);
-return 0;
-}
+    int n, i, sum;
+    printf("enter how many numbers do you wanna add\n");
+    scanf("%d", &n);
+    for (i = 1; i <= n; i++)
+    {
+        sum = sum + i;
+    }
+    printf("%d", sum);
 
+    return 0;
+}

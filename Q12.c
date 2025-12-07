@@ -1,4 +1,4 @@
-//Q12: Write a program to input an integer and check whether it is positive, negative //zero using nested if–else.
+// Q12//: Write a program to input an integer and check whether it is positive, negative or zero using nested if–else.
 
 /*
 Sample Test Cases:
@@ -18,24 +18,27 @@ Output 3:
 Positive
 
 */
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-int a;
-printf("Enter the number you want to check :");
-scanf(" %d",&a);
-if(a>0)
-{
-printf("Number is postive\n");
-}
-else if(a<0)
-{
-printf("Number is negative\n);
-}
-else
-{
-printf("Number is zero\n");
-}
-return 0;
-}
+    int num;
+    printf("Enter any Number :");
+    scanf("%d", &num);
+    if (num >= 0)
+    {
+        if (num == 0)
+        {
+            printf("Zero");
+        }
+        else
+        {
+            printf("Number is positive");
+        }
+    }
 
+    else if (num < 0)
+    {
+        printf("Number is negative");
+    }
+    return 0;
+}

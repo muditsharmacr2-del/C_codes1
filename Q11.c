@@ -1,4 +1,4 @@
-//Q11: Write a program to input an integer and check whether it is even or odd using if–else.
+// Q11//: Write a program to input an integer and check whether it is even or odd using if–else.
 
 /*
 Sample Test Cases:
@@ -13,19 +13,25 @@ Output 2:
 12 is even
 
 */
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-int a;
-printf("Enter the number you want to check :");
-scanf(" %d",&a);
-if(a%2==0)
-{
-printf("your number is even\n");
-}
-else{
-printf("your number is odd\n");
-}
-return 0;
-}
+    int num;
+    printf("Enter any Number :");
+    scanf("%d", &num);
 
+    if (num % 2 == 0)
+    {
+        printf(" %d is  Even  ;", num);
+        if (num == 0)
+        {
+            printf(" %d is neither odd or even ;", num);
+        }
+    }
+    else
+    {
+        printf(" %d is  odd  ;", num);
+    }
+
+    return 0;
+}

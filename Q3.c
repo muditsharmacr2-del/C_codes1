@@ -1,4 +1,4 @@
-//Q3: Write a program to calculate the area and perimeter of a rectangle given its length and breadth.
+// Q3: Write a program to calculate the area and perimeter of a rectangle given its length and breadth.
 
 /*
 Sample Test Cases:
@@ -13,21 +13,16 @@ Output 2:
 Area=21, Perimeter=20
 
 */
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-int l,b,a,p;
-printf("Enter the length :");
-scanf("%d",&l);
-printf("Enter the breadth :");
-scanf("%d",&b);
-a=l*b;
-p=2*(l+b);
-printf("Area of rectangle %d\n",a);
+    int a, b;
+    printf("Enter the length and breadth\n");
+    scanf("%d %d", &a, &b);
+    int perimeter = 2 * (a + b);
+    int area = a * b;
+    printf("%d is the perimeter\n ", perimeter);
+    printf("%d is the area", area);
 
-printf("Perimeter of rectangle %d\n",p);
-return 0;
+    return 0;
 }
-
-
-

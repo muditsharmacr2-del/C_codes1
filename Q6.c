@@ -1,4 +1,4 @@
-//Q6: Write a program to swap two numbers using a third variable.
+// Q6: Write a program to swap two numbers using a third variable.
 
 /*
 Sample Test Cases:
@@ -13,23 +13,16 @@ Output 2:
 After swap: 1 -1
 
 */
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-int a,b,c;
-printf("Enter first number:");
-scanf("%d",&a);
-printf("Enter second number:");
-scanf("%d",&b);
+    printf("enter two different numbers");
+    int a, b;
+    scanf("%d %d", &a, &b);
+    int c = a;
+    a = b;
+    b = c;
+    printf("%d %d", a, b);
 
-c=a;
-a=b;
-b=c;
-printf("Interchange varables are a:");
-printf("%d\n",a);
-
-printf("Interchange varables are b:");
-printf("%d\n",b);
-return 0;
+    return 0;
 }
-

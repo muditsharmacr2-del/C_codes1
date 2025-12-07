@@ -1,4 +1,4 @@
-/*Q13: Write a program to input a year and check whether it is a leap year or not using //conditional statements.*/
+// Q13//: Write a program to input a year and check whether it is a leap year or not using conditional statements.
 
 /*
 Sample Test Cases:
@@ -18,28 +18,24 @@ Output 3:
 Leap year
 
 */
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-int a;
-printf("Enter the year you want to check:");
-scanf(" %d",&a);
-if(a%4==0)
-{
-printf("YOUR YEAR IS A LEAP YEAR\n");
-}
-else if(a%100==0)
-{
-printf("Your year is a leap year\n");
-}
-else if(a%400==0)
-{
-printf("your year is leap year\n");
-}
-else
-{
-printf("your year is not a leap year\n");
-}
-return 0;
-}
+    int yr;
+    printf("Enter a year:");
+    scanf("%d", &yr);
+    if (yr % 400 == 0)
+    {
+        printf(" Leap year ");
+    }
+    else if ((yr % 4 == 0) && (yr % 100 != 00))
+    {
+        printf(" Leap Year ");
+    }
+    else
+    {
+        printf("Not a Leap Year");
+    }
 
+    return 0;
+    }

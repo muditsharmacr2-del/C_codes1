@@ -1,19 +1,29 @@
+// Q10: Write a program to input time in seconds and convert it to hours:minutes:seconds format.
+
+/*
+Sample Test Cases:
+Input 1:
+3661
+Output 1:
+1:1:1
+
+Input 2:
+7322
+Output 2:fghhf
+2:2:2
+
+*/
 #include <stdio.h>
-
-int main() {
-    int seconds, hours, minutes;
-
-   
-    printf("Enter time in seconds: ");
-    scanf("%d", &seconds);
-
-   
-    hours = seconds / 3600;
-    seconds = seconds % 3600;     
-    minutes = seconds / 60;       
-    seconds = seconds % 60;       
-    printf("%d:%d:%d\n", hours, minutes, seconds);
-
+#include <math.h>
+int main()
+{
+    int sec, min, hr;
+    printf("Enter secondd");
+    scanf("%d", &sec);
+    hr = sec / 3600;
+    sec = sec % 3600;
+    min = sec / 60;
+    sec = sec % 60;
+    printf("%d:%d:%d", hr, min, sec);
     return 0;
 }
-
